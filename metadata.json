@@ -1,0 +1,6 @@
+{
+  "name": "The Ritual",
+  "description": "An elevated, sensory coffee experience and interactive roastery with a custom brewing boutique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
